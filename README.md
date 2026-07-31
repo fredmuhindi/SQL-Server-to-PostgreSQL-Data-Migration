@@ -8,25 +8,25 @@ To make the process reliable and reusable, I added logging and error handling so
 
 **Key Responsibilities:**
 
-    -Connected to SQL Server and PostgreSQL databases using Python.
-    -Extracted data from SQL Server tables.
-    -Converted SQL Server data types to PostgreSQL-compatible  formats.
-    -Loaded data into PostgreSQL.
-    -Automated migration across multiple tables.
-    -Validated migrated data using row count and null value comparisons.
-    -Implemented logging and exception handling.
-    -Optimized migration for efficiency and reliability.
+- Connected to SQL Server and PostgreSQL databases using Python.
+- Extracted data from SQL Server tables.
+- Converted SQL Server data types to PostgreSQL-compatible  formats.
+- Loaded data into PostgreSQL.
+- Automated migration across multiple tables.
+- Validated migrated data using row count and null value comparisons.
+- Implemented logging and exception handling.
+- Optimized migration for efficiency and reliability.
 
 **Technologies Used:**
 
--Python
--SQL Server
--PostgreSQL
--SQLAlchemy
--pyodbc
--psycopg2
--pandas
--Git
+- Python
+- SQL Server
+- PostgreSQL
+- SQLAlchemy
+- pyodbc
+- psycopg2
+- pandas
+- Git
 
 **Key Outcomes:**
 
